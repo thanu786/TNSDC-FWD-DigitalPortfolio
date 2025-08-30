@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: white; 
+      color: #333;
+    }
+
+    /* Title */
+    header {
+      background: #9370db; 
+      color: white;
+      text-align: center;
+      padding: 40px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    /* Box styling */
+    .box {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 25px;
+      background: #f9f9f9;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      text-align: center;
+    }
+    .box h2 {
+      margin-bottom: 20px;
+      color: #5d3fd3;
+    }
+
+    /* About Me */
+    #about img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      border: 4px solid #9370db;
+      margin-bottom: 15px;
+    }
+
+    /* Grid for skills, education, projects, achievements */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #e6e6fa;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    /* Contact form */
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 400px;
+      margin: auto;
+    }
+    input, textarea {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      width: 100%;
+    }
+    button {
+      padding: 12px;
+      border: none;
+      background: #9370db;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #6a5acd;
+    }
+
+    /* Footer */
+    footer {
+      background: #9370db;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+      border-top-left-radius: 12px;
+      border-top-right-radius: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Title -->
+  <header>
+    <h1>Digital Portfolio</h1>
+  </header>
+
+    <!-- Home -->
+  <div class="box" id="home">
+    <h2>Home</h2>
+    <p>Welcome to my Digital Portfolio! I am a college student with a passion for technology, creativity, and problem-solving.</p>
+    <p>This portfolio showcases my personal background, academic journey, skills, and innovative projects.</p>
+    <p>Through this space, I aim to highlight my achievements and share my interest in learning and building new solutions.</p>
+    <p>Feel free to explore my work and get in touch for collaborations or opportunities.</p>
+  </div>
+
+      <!-- About Me -->
+  <div class="box" id="about">
+    <h2>About Me</h2>
+    <img src="C:\Users\Mubarak Basha\Downloads\IMG_20250809_181539.jpg" width="250" height="250" alt="My Photo">
+    <p><strong>Name:</strong> Thanzeerabanu M</p>
+    <p><strong>DOB:</strong> 28 May 2006</p>
+    <p><strong>Education:</strong> B.Sc. Computer Science (2024 - 2027)</p>
+    <p><strong>College:</strong> Sri Akilandeswari Women's College</p>
+    <p><strong>Gmail:</strong> tamubarak786@gmail.com</p>
+    <p><strong>Location:</strong> No.24, New Masuthi Street, Cheyyar, Tamil Nadu</p>
+    <p><strong>Interests:</strong> Web Development, Programming, Designing, and Problem Solving</p>
+    <p><strong>Goal:</strong> To become a skilled software developer and contribute innovative solutions to real-world problems.</p>
+    
+    <!-- Additional Info -->
+    <h3 style="color:#5d3fd3; margin-top:20px;">Additional Information</h3>
+    <p><strong>Hobbies:</strong> Drawing, Listening to music, Exploring new technologies</p>
+    <p><strong>Strengths:</strong> Quick learner, Creative thinker, Team player, Good communication</p>
+    <p><strong>Languages Known:</strong> Tamil, English,Urdu,Hindi</p>
+    <p><strong>Future Aspiration:</strong> To work in a leading IT company, gain experience, and eventually build innovative applications that help society.</p>
+  </div>
+
+
+  <!-- Skills -->
+  <div class="box" id="skills">
+    <h2>My Skills</h2>
+    <div class="grid">
+      <div class="card">HTML</div>
+      <div class="card">CSS</div>
+      <div class="card">JavaScript</div>
+      <div class="card">Python</div>
+      <div class="card">C++</div>
+    </div>
+  </div>
+
+  <!-- Education -->
+  <div class="box" id="education">
+    <h2>Education</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>B.Sc. Computer Science</h3>
+        <p>Sri Akilandeswari Women's College, Wandiwash</p>
+        <p>2024 - 2027</p>
+      </div>
+      <div class="card">
+        <h3>Higher Secondary</h3>
+        <p>Government Girls Higher Secondary School, Cheyyar</p>
+        <p>2019 - 2024</p>
+      </div>
+      <div class="card">
+        <h3>Secondary School</h3>
+        <p>Municiple Muslim Middle School, Cheyyar</p>
+        <p>2012 - 2019</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Projects -->
+  <div class="box" id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Library Management System</h3>
+        <p>A system to manage books, students, and transactions efficiently.</p>
+      </div>
+      <div class="card">
+        <h3>Portfolio Website</h3>
+        <p>Designed and built a responsive digital portfolio using HTML, CSS, and JavaScript.</p>
+      </div>
+      <div class="card">
+        <h3>Event Registration Portal</h3>
+        <p>Created an online platform for students to register for college events.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Achievements -->
+  <div class="box" id="achievements">
+    <h2>Achievements</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Best Student Award</h3>
+        <p>Received Best Student Award for academic excellence in 2023.</p>
+      </div>
+      <div class="card">
+        <h3>Certificate of Merit</h3>
+        <p>Awarded for outstanding performance in programming contests.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact -->
+  <div class="box" id="contact">
+    <h2>Contact Me</h2>
+    <p>Fill in your details to get in touch:</p>
+    <form onsubmit="return submitForm()">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <p id="response"></p>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Digital Portfolio | Designed by Thanzeerabanu M</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    function submitForm() {
+      let name = document.getElementById("name").value;
+      document.getElementById("response").innerText =
+        "Thank you, " + name + "! Your message has been received.";
+      return false; 
+    }
+  </script>
+
+</body>
+</html>
